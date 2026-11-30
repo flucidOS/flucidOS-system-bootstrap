@@ -3,4 +3,5 @@ description: This is the bootstrap, configured to produce executables that link 
 
 depends:
 - pkgs/fs.bst
+- tools/sysroot-setup.bst
 - all.bst

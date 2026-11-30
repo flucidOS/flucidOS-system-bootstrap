@@ -8,13 +8,17 @@ sources:
 depends:
 - pkgs/glibc.bst
 - pkgs/elfutils.bst
+- pkgs/cpio.bst
+- pkgs/xz.bst
+- pkgs/gdb.bst
 
 runtime-depends:
 - pkgs/dwz.bst
-- pkgs/cpio.bst # Needed to copy sources into /usr/src
-- pkgs/xz.bst # Needed for minidebuginfo
-- pkgs/gdb.bst # Needed for gdb-add-index
 
 build-depends:
+- freedesktop-sdk.bst:bootstrap/xxhash.bst
 - pkgs/help2man.bst
 - tools/toolchain.bst
+
+environment:
+  CPPFLAGS: -idirafter /usr/include
