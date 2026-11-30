@@ -16,7 +16,7 @@ variables:
     --with-sysroot=%{bootstrap-sysroot}
     --target=%{bootstrap-triplet}
     --with-lib-path=%{libdir}
-    --disable-nls --disable-werror --disable-plugins
+    --disable-nls --disable-werror --enable-plugins
 
 config:
   install-commands:

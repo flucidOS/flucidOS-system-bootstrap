@@ -27,8 +27,8 @@ alias up := update
 
 # Check out a built bst element
 @checkout ELEMENT:
-    [ -d result ] && rm -rf result/
-    bst --no-strict artifact checkout -d none --no-integrate {{ELEMENT}} --directory result/
+    rm -rf result/
+    bst artifact checkout {{ELEMENT}} --directory result/
 
 # Run the toolchain smoke test
 @test:

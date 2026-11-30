@@ -3,6 +3,8 @@ kind: autotools
 sources:
 - kind: gnu
   name: binutils
+- kind: patch
+  path: patches/binutils/0001-include-limits-for-path-max.patch
 
 build-depends:
 - freedesktop-sdk.bst:components/texinfo.bst

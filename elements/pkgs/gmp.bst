@@ -3,6 +3,8 @@ kind: autotools
 sources:
 - kind: gnu
   name: gmp
+- kind: patch
+  path: patches/gmp/0001-gcc16-configure-probe.patch
 
 build-depends:
 - tools/import-fdo.bst

@@ -1,0 +1,11 @@
+--- a/ld/ldmain.c
++++ b/ld/ldmain.c
+@@ -42,6 +42,8 @@
+ #include "ldctor.h"
+ #include "plugin.h"
+ 
++#include <linux/limits.h>
++
+ /* Somewhere above, sys/stat.h got included.  */
+ #if !defined(S_ISDIR) && defined(S_IFDIR)
+ #define	S_ISDIR(m) (((m) & S_IFMT) == S_IFDIR)

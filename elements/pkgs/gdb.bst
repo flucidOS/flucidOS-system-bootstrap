@@ -9,6 +9,7 @@ depends:
 - pkgs/zlib.bst
 - pkgs/xz.bst
 - pkgs/gmp.bst
+- pkgs/mpfr.bst
 
 build-depends:
 - tools/toolchain.bst

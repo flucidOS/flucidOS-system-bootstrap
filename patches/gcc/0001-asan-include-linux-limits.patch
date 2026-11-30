@@ -1,0 +1,10 @@
+--- a/libsanitizer/asan/asan_linux.cpp
++++ b/libsanitizer/asan/asan_linux.cpp
+@@ -24,6 +24,7 @@
+ #  include <dlfcn.h>
+ #  include <fcntl.h>
+ #  include <limits.h>
++#  include <linux/limits.h>
+ #  include <pthread.h>
+ #  include <stdio.h>
+ #  include <sys/mman.h>

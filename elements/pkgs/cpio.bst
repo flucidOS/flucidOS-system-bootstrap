@@ -3,6 +3,8 @@ kind: autotools
 sources:
 - kind: gnu
   name: cpio
+- kind: patch
+  path: patches/cpio/0001-fix-xstat-function-pointer-prototype.patch
 
 build-depends:
 - tools/toolchain.bst

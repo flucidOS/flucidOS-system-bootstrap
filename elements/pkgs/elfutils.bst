@@ -12,6 +12,12 @@ depends:
 build-depends:
 - tools/toolchain.bst
 
+environment:
+  CFLAGS: >-
+    -Wno-error=unused-but-set-variable
+    -Wno-error=discarded-qualifiers
+    -Wno-error=unterminated-string-initialization
+
 variables:
   conf-local: >-
     --disable-debuginfod

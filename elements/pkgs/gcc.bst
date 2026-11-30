@@ -1,3 +1,4 @@
+
 kind: autotools
 
 sources:
@@ -9,6 +10,8 @@ sources:
 - kind: gnu
   name: mpc
   directory: mpc
+- kind: patch
+  path: patches/gcc/0001-asan-include-linux-limits.patch
 
 depends:
 - pkgs/gmp.bst
@@ -28,10 +31,16 @@ environment:
   CXX: '%{bootstrap-triplet}-g++'
   AR: '%{bootstrap-triplet}-ar'
   RANLIB: '%{bootstrap-triplet}-ranlib'
+  CFLAGS: "-idirafter /tools/include"
+  CXXFLAGS: "-idirafter /tools/include"
 
 variables:
   build-dir: build
   conf-local: >-
+    --build=x86_64-pc-linux-gnu
+    --host=%{bootstrap-triplet}
+    --target=%{bootstrap-triplet}
+    --with-sysroot=%{bootstrap-sysroot}
     --with-local-prefix=%{prefix}
     --with-native-system-header-dir=%{includedir}
     --disable-multilib

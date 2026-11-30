@@ -1,0 +1,10 @@
+--- a/src/extern.h
++++ b/src/extern.h
+@@ -100 +100 @@
+-extern int (*xstat) ();
++extern int (*xstat) (const char *, struct stat *);
+--- a/src/global.c
++++ b/src/global.c
+@@ -188 +188 @@
+-int (*xstat) ();
++int (*xstat) (const char *, struct stat *);

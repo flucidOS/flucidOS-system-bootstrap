@@ -122,3 +122,6 @@ projects:
     pkgs/libstdcxx.bst:
     - suffix: gcc/gcc-16.2.0/gcc-16.2.0.tar.xz
       sha256sum: e6738e29597f733270731aa90600f37ffdc045079dfc27ec7e8192cc81085c3e
+    pkgs/mpfr.bst:
+    - suffix: mpfr/mpfr-4.2.2.tar.xz
+      sha256sum: b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01
